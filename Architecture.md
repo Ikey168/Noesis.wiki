@@ -15,47 +15,7 @@
 </ol>
 <hr>
 <h2><strong>📂 System Architecture Diagram</strong></h2>
-<pre><code class="language-plantuml">@startuml
-title NeuroNews System Architecture
-
-actor User
-actor Admin
-
-rectangle "Scraping &amp; Ingestion Layer" {
-  [Scrapy / Playwright Scrapers] --&gt; [AWS Lambda]
-  [AWS Lambda] --&gt; [AWS S3 (Raw Data)]
-}
-
-rectangle "NLP Processing &amp; Analysis" {
-  [AWS Lambda] --&gt; [Text Preprocessing]
-  [Text Preprocessing] --&gt; [Sentiment Analysis]
-  [Text Preprocessing] --&gt; [Entity Recognition]
-  [Entity Recognition] --&gt; [AWS Neptune (Knowledge Graph)]
-  [Sentiment Analysis] --&gt; [AWS Redshift (Processed Data)]
-}
-
-rectangle "Event Detection &amp; Summarization" {
-  [AWS Lambda] --&gt; [BERT + k-Means Clustering]
-  [BERT + k-Means Clustering] --&gt; [AWS Redshift]
-  [AWS Redshift] --&gt; [Event Summary Generator]
-}
-
-rectangle "Data Storage &amp; API Layer" {
-  [AWS Redshift] --&gt; [FastAPI REST API]
-  [AWS Neptune (Knowledge Graph)] --&gt; [FastAPI REST API]
-  [DynamoDB] --&gt; [FastAPI REST API]
-}
-
-rectangle "Dashboard &amp; Reporting" {
-  [FastAPI REST API] --&gt; [AWS QuickSight / Streamlit]
-  [FastAPI REST API] --&gt; [Automated Reports (PDF, CSV)]
-}
-
-User --&gt; [FastAPI REST API] : Requests
-Admin --&gt; [AWS QuickSight / Streamlit] : Views Dashboards
-
-@enduml
-</code></pre>
+![image](https://github.com/user-attachments/assets/dd660aed-7df9-4434-b754-2dac0e83aa03)
 <hr>
 <h2><strong>📂 Component Breakdown</strong></h2>
 <h3><strong>1️⃣ Web Scraping &amp; Ingestion</strong></h3>
