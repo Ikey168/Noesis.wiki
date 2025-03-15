@@ -15,7 +15,9 @@
 </ol>
 <hr>
 <h2><strong>📂 System Architecture Diagram</strong></h2>
-![image](https://github.com/user-attachments/assets/dd660aed-7df9-4434-b754-2dac0e83aa03)
+
+![](https://uml.planttext.com/plantuml/png/XLJ1Rjim3BtxAuWUYWnRqCDkEmnDwxGerWMPbNM78WVMvcoXbfH9z39lsB-NSemaQEpjObWa7_duAEeoC7fkJ9smvffWGOrt2ze6K6rWCZ3pUQMPScuy9PYpy_0raEz_PuNHDl7YHbiA_4pb7ZVQbd0ETxQamDfPkCUM_1dyIHuxTmiNiAontNfTLWoTZNnOmtJw4HvdtvG0p5E1w-JuSF2gzp39S0ifChvP9t-Fwo_kbx3qBgSGTYnc5kiswD2LFqctebyiyRJPGwJeW74NhSYoDlBPP_rNz5o2kOMCSbTQ7OMGw07ZeR45RRYn19DFrcrhAag2Mz6caYQ7QX-06HMXqjyP9dtlL0ogC_yP4wGKvna7SmwgCGQz_etnFApHrJnRmLjudducj06kwqOkXjz9DUux9TUFSt_iLUeexMYqS4kMFChDUaKyDWDAx2YQo52NTqUNQY3h3GQEGTbShM9qNtjSu55OsbeqBhqQZNZ5CrHF3dqX93FQEC-YHKVo17WGw4kZysVLxSA5DEa9JQsZN6EOXfr1bXdlIWGPUthp3gxLGpVmk9yZRE63O7uqifSXwNRtlom4yQ3ZUx1lBIINP0jvCbu0)
+
 <hr>
 <h2><strong>📂 Component Breakdown</strong></h2>
 <h3><strong>1️⃣ Web Scraping &amp; Ingestion</strong></h3>
