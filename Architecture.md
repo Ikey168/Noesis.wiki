@@ -88,9 +88,3 @@ Endpoint | Description
 🔹 <strong>Blockchain-Based News Verification</strong></p>
 <p>📖 Check out the <strong>[<a href="https://github.com/your-username/neuronews/wiki/Roadmap">Roadmap</a>]</strong> for upcoming features! 🚀</p>
 <hr>
-<h3><strong>📬 Need Help?</strong></h3>
-<p>🔗 <strong>GitHub Issues:</strong> Report bugs &amp; request features.<br>
-🔗 <strong>Pull Requests:</strong> Contributions welcome!<br>
-📧 <strong>Email:</strong> <a href="mailto:your-email@example.com">your-email@example.com</a></p>
-<hr>
-<p>Let me know if you'd like any modifications or additions! 🚀</p></body></html>### 
