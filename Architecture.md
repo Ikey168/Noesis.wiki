@@ -290,3 +290,14 @@ NeuroNews is deployed using **AWS cloud services** with a CI/CD pipeline:
 🔹 **Blockchain-Based News Verification**  
 
 📖 Check out the **[[[Roadmap](https://github.com/your-username/neuronews/wiki/Roadmap)](https://github.com/your-username/neuronews/wiki/Roadmap)]** for upcoming features! 🚀  
+
+---
+
+### **📬 Need Help?**
+🔗 **GitHub Issues:** Report bugs & request features.  
+🔗 **Pull Requests:** Contributions welcome!  
+📧 **Email:** [[your-email@example.com](mailto:your-email@example.com)](mailto:your-email@example.com)  
+
+---
+
+Let me know if you'd like any modifications or additions! 🚀
